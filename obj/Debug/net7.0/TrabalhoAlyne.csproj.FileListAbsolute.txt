@@ -1,0 +1,14 @@
+C:\Users\dotul\source\repos\TrabalhoAlyne\TrabalhoAlyne\bin\Debug\net7.0\TrabalhoAlyne.exe
+C:\Users\dotul\source\repos\TrabalhoAlyne\TrabalhoAlyne\bin\Debug\net7.0\TrabalhoAlyne.deps.json
+C:\Users\dotul\source\repos\TrabalhoAlyne\TrabalhoAlyne\bin\Debug\net7.0\TrabalhoAlyne.runtimeconfig.json
+C:\Users\dotul\source\repos\TrabalhoAlyne\TrabalhoAlyne\bin\Debug\net7.0\TrabalhoAlyne.dll
+C:\Users\dotul\source\repos\TrabalhoAlyne\TrabalhoAlyne\bin\Debug\net7.0\TrabalhoAlyne.pdb
+C:\Users\dotul\source\repos\TrabalhoAlyne\TrabalhoAlyne\obj\Debug\net7.0\TrabalhoAlyne.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dotul\source\repos\TrabalhoAlyne\TrabalhoAlyne\obj\Debug\net7.0\TrabalhoAlyne.AssemblyInfoInputs.cache
+C:\Users\dotul\source\repos\TrabalhoAlyne\TrabalhoAlyne\obj\Debug\net7.0\TrabalhoAlyne.AssemblyInfo.cs
+C:\Users\dotul\source\repos\TrabalhoAlyne\TrabalhoAlyne\obj\Debug\net7.0\TrabalhoAlyne.csproj.CoreCompileInputs.cache
+C:\Users\dotul\source\repos\TrabalhoAlyne\TrabalhoAlyne\obj\Debug\net7.0\TrabalhoAlyne.dll
+C:\Users\dotul\source\repos\TrabalhoAlyne\TrabalhoAlyne\obj\Debug\net7.0\refint\TrabalhoAlyne.dll
+C:\Users\dotul\source\repos\TrabalhoAlyne\TrabalhoAlyne\obj\Debug\net7.0\TrabalhoAlyne.pdb
+C:\Users\dotul\source\repos\TrabalhoAlyne\TrabalhoAlyne\obj\Debug\net7.0\TrabalhoAlyne.genruntimeconfig.cache
+C:\Users\dotul\source\repos\TrabalhoAlyne\TrabalhoAlyne\obj\Debug\net7.0\ref\TrabalhoAlyne.dll
